@@ -1,0 +1,8 @@
+{
+  "name": "GeoPhoto Map",
+  "description": "An application that allows users to capture photos and tag them with their current geolocation, displaying the captured moments on a map-like interface.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
